@@ -201,4 +201,92 @@ Når KI-systemet forbedrer resultatet av en aktivitet tidligere utført av et me
 Mønstergjenkjenning i praksis og vedtak
 
 ## q
-Ska
+Skal KI-systemet brukes for å gjenkjenne mønstre i avgjørelser eller gjenkjenne avvik fra tidligere praksis?
+
+## help
+
+## read-more
+- read-more-about:
+- read-more-text:
+
+## options
+### isReport
+- next: highrisk
+- buttonText: Ja
+- label: KI-systemet brukes for å gjenkjenne mønstre i avgjørelser eller gjenkjenne avvik fra tidligere praksis
+
+### notReport
+- next: node7
+- buttonText: Nei
+- label: KI-systemet *skal ikke* brukes for å gjenkjenne mønstre i avgjørelser eller gjenkjenne avvik fra tidligere praksis
+
+## note
+- label: Begrunn svaret ditt
+- hint:
+- required: false
+
+---
+
+# node7
+## step-title
+Forberedelse av avgjørelser
+
+## q
+Skal KI-systemet brukes for å forberede en avgjørelse eller vurdering på et av områdene omtalt i Billag 3?
+
+## help
+Se KI-forordningen art. 6 nr. 3 bokstav d. Noen eksempler på dette kan være løsninger for filhåndtering, med funksjoner som søk og gjenfinning, indeksering, tekst eller taleprosessering, og kobling av dokumenter med andre kilder. Andre eksempler er KI systemer brukt for å oversette originaldokumenter, oppsummere dokumenter som er kommet inn som underlag til en søknad, eller til å oppsummere en vurdering fra rådgivende overlege
+
+## read-more
+- read-more-about:
+- read-more-text:
+
+## options
+### isReport
+- next: lowrisk
+- buttonText: Ja
+- label: KI-systemet brukes for å forberede en avgjørelse eller vurdering på et av områdene omtalt i Billag 3.
+
+### notReport
+- next: highrisk
+- buttonText: Nei
+- label: KI-systemet *skal ikke* brukes for å forberede en avgjørelse eller vurdering på et av områdene omtalt i Billag 3
+
+## note
+- label: Begrunn svaret ditt
+- hint:
+- required: false
+
+---
+
+# highrisk
+## step-title
+Høy risiko
+
+## q
+KI-systemet klassifiseres som høy-risiko.
+
+## help
+
+## shape
+stadium
+
+## end
+true
+
+---
+
+# lowrisk
+## step-title
+Ikke høy risiko
+
+## q
+KI-systemet klassifiseres ikke som høy risiko.
+
+## help
+
+## shape
+stadium
+
+## end
+true
