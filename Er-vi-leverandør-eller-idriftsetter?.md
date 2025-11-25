@@ -44,10 +44,14 @@ Svar Nei dersom Nav har kjøpt et ferdigutviklet KI-system («hyllevare») eller
 Vesentlig endring eller modelltilpasning
 
 ## q
-Gjør du trening, finjustering ('fine-tuning'), parameterendring eller annet som vesentlig endrer KI-systemet?
+Skal du trene, finjustere ('fine-tune'), endre parametere eller gjøre annet som vesentlig endrer KI-systemet?
 
 ## help
-En vesentlig endring er en endring i et KI-system etter at det har blitt satt på markedet eller tatt i bruk, som ikke var planlagt under den opprinnelige samsvarsvurderingen (Conformity Assessment) av systemet. Denne endringen kan påvirke om KI-systemet fremdeles oppfyller kravene i KI-forordningen. Vesentlige endringer kan også endre den tiltenkte bruken av KI-systemet. For eksempel vil endringer i operativsystemet eller programvarearkitekturen som kan påvirke etterlevelse av regelverket anses som vesentlige endringer. Derimot vil endringer som var planlagt og vurdert av leverandøren i samsvarsvurderingen, som f.eks. endringer i algoritmen og ytelsen til KI-systemer som fortsetter å lære etter å ha blitt satt på markedet, ikke regnes som vesentlige endringer. Dersom Nav gjør en vesentlig endring må vi gjøre en ny samsvarsvurdering.
+Svar Ja dersom du foretar en endring etter at systemet er tatt i bruk som ikke var planlagt under den opprinnelige samsvarsvurderingen (Conformity Assessment) av systemet. Dette omfatter endringer som kan påvirke om systemet fortsatt oppfyller kravene i KI-forordningen eller endrer den tiltenkte bruken, for eksempel trening, finjustering eller parameterendringer. For eksempel vil også endringer i operativsystemet eller programvarearkitekturen anses som vesentlige endringer.    
+
+Derimot vil endringer som var planlagt og vurdert av leverandøren i samsvarsvurderingen, som f.eks. endringer i algoritmen og ytelsen til KI-systemer som fortsetter å lære etter å ha blitt satt på markedet, ikke regnes som vesentlige endringer. 
+
+Dersom Nav gjør en vesentlig endring må vi gjøre en ny samsvarsvurdering.
 
 ## read-more
 - read-more-about:
