@@ -47,9 +47,9 @@ Vesentlig endring eller modelltilpasning
 Skal du trene, finjustere ('fine-tune'), endre parametere eller gjøre annet som vesentlig endrer KI-systemet?
 
 ## help
-Svar Ja dersom du foretar en endring etter at systemet er tatt i bruk som ikke var planlagt under den opprinnelige samsvarsvurderingen (Conformity Assessment) av systemet. Dette omfatter endringer som kan påvirke om systemet fortsatt oppfyller kravene i KI-forordningen eller endrer den tiltenkte bruken, for eksempel trening, finjustering eller parameterendringer. For eksempel vil også endringer i operativsystemet eller programvarearkitekturen anses som vesentlige endringer.    
+Svar Ja dersom du foretar en endring etter at systemet er tatt i bruk som ikke var planlagt under den opprinnelige samsvarsvurderingen (Conformity Assessment) av systemet. Dette omfatter endringer som kan påvirke om systemet fortsatt oppfyller kravene i KI-forordningen eller endrer den tiltenkte bruken, for eksempel trening, finjustering eller parameterendringer. Endringer i operativsystemet eller programvarearkitekturen kan for eksempel også anses som vesentlige endringer.    
 
-Derimot vil endringer som var planlagt og vurdert av leverandøren i samsvarsvurderingen, som f.eks. endringer i algoritmen og ytelsen til KI-systemer som fortsetter å lære etter å ha blitt satt på markedet, ikke regnes som vesentlige endringer. 
+Derimot vil endringer som var planlagt og vurdert av leverandøren i samsvarsvurderingen, som f.eks. endringer i algoritmen og ytelsen til KI-systemer som fortsetter å lære etter å ha blitt satt på markedet, ikke regnes som vesentlige endringer. Gjør du slike endringer svarer du Nei.
 
 Dersom Nav gjør en vesentlig endring må vi gjøre en ny samsvarsvurdering.
 
