@@ -83,8 +83,7 @@ Endret formål
 Skal du bruke KI-systemet til noe annet enn det er bestemt at KI-systemet kan brukes til?
 
 ## help
-Du finner informasjon om hva systemet kan brukes til enten i instruksjoner eller teknisk dokumentasjon som følger med systemet, i avtalen eller salgsmateriale.
-
+Før du tar i bruk systemet på en ny måte, må du forsikre deg om at bruken er tillatt. Du finner informasjon om hva systemet kan brukes til i instruksjoner eller teknisk dokumentasjon som følger med systemet, i avtalen eller salgsmateriale og produktbeskrivelser.
 ## read-more
 - read-more-about:
 - read-more-text:
