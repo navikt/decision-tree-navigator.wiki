@@ -2,19 +2,20 @@
 Er vi leverandør eller idriftsetter?
 
 # intro-text
-Dette treet avklarer hvilken rolle Nav får etter forordningen: leverandør (provider) eller idriftsetter (deployer). Det ser på hvor løsningen kommer fra, hva slags endringer Nav gjør, hvilken bruk som er planlagt, og om systemet fremstår som Navs eget produkt. Resultatet avgjør hvilke plikter som gjelder.
+Dette treet avklarer hvilken rolle Nav har etter KI-forordningen: leverandør (provider) eller idriftsetter (deployer). I treet ser vi på hvor KI-løsningen kommer fra, hva slags endringer Nav gjør, hvilken bruk som er planlagt og om systemet fremstår som Navs eget produkt. Resultatet avgjør hvilke plikter som gjelder.
 
 ---
 
 # start
 ## step-title
-Egenutvikling vs. hyllevare
+Egenutvikling eller hyllevare
 
 ## q
 Har Nav utviklet eller spesialbestilt KI-systemet?
 
 ## help
-Et eksempel på det motsatte er der Nav kjøper hyllevare, altså et ferdigutviklet KI-system eller en GKI-modell som allerede finnes på markedet hos en leverandør. I disse tilfellene kan du svare nei her.
+Svar Ja dersom Nav selv har utviklet KI-systemet, eller har fått det spesialtilpasset av en leverandør etter egne krav og spesifikasjoner.
+Svar Nei dersom Nav har kjøpt et ferdigutviklet KI-system («hyllevare») eller en generell KI-modell (GKI) som allerede finnes på markedet, uten at det er gjort spesialtilpasninger for Nav.
 
 ## read-more
 - read-more-about:
