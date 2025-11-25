@@ -83,7 +83,7 @@ Endret formål
 Skal du bruke KI-systemet til noe annet enn det er bestemt at KI-systemet kan brukes til?
 
 ## help
-Før du tar i bruk systemet på en ny måte, må du forsikre deg om at bruken er tillatt. Du finner informasjon om hva systemet kan brukes til i instruksjoner eller teknisk dokumentasjon som følger med systemet, i avtalen eller salgsmateriale og produktbeskrivelser.
+Før du tar i bruk systemet på en ny måte, må du forsikre deg om at bruken er tillatt. Du finner informasjon om hva systemet kan brukes til i instruksjoner eller teknisk dokumentasjon som følger med systemet, i avtalen med leverandøren, i salgsmateriale eller produktbeskrivelser.
 ## read-more
 - read-more-about:
 - read-more-text:
@@ -92,12 +92,12 @@ Før du tar i bruk systemet på en ny måte, må du forsikre deg om at bruken er
 ### isReport
 - next: provider
 - buttonText: Ja
-- label: Du skal bruke KI-systemet til noe annet enn det tilbyderen (provider) har beskrevet ('intended purpose')
+- label: Du skal bruke KI-systemet til noe annet enn det leverandøren har tillatt
 
 ### notReport
 - next: node4
 - buttonText: Nei
-- label: Du skal bruke KI-systemet i tråd med tilbyders (providers) anvisninger
+- label: Du skal bruke KI-systemet i tråd med leverandørens anvisninger
 
 ## note
 - label: Begrunn svaret ditt
@@ -114,7 +114,7 @@ Nav som avsender
 Skal KI-systemet tas i bruk under Navs eller logo?
 
 ## help
-
+Dersom Nav setter sitt navn eller varemerke (logo) på KI-systemet blir vi betraktet som leverandør av KI-systemet. 
 ## read-more
 - read-more-about:
 - read-more-text:
@@ -142,7 +142,7 @@ Skal KI-systemet tas i bruk under Navs eller logo?
 Nav anses som leverandør (provider) av løsningen etter KI-forordningen.
 
 ## q
-Nav har rollen som tilbyder/leverandør (provider) av KI-systemet
+Nav har rollen som leverandør (provider) av KI-systemet
 
 ## read-more
 - read-more-about:
@@ -164,7 +164,7 @@ true
 Nav som idriftsetter (deployer)
 
 ## q
-Nav har rollen som bruker/idriftsetter (deployer) av KI-systemet
+Nav har rollen som idriftsetter (deployer) av KI-systemet
 
 ## read-more
 - read-more-about:
