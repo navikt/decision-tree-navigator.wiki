@@ -2,12 +2,14 @@
 Hvilket risikonivå har KI-systemet mitt?
 
 # intro-text
-Dette treet hjelper deg å bestemme hvilken risikokategori et KI-system tilhører etter KI-forordningen. Jo høyere risikoen er, desto strengere er reglene i forordningen. 
+Dette treet hjelper deg å bestemme hvilken risikokategori et KI-system tilhører etter KI-forordningen. Jo høyere risikoen er, desto strengere er reglene i forordningen.  
 Kategoriene i dette treet er:
 -	Lav risiko
 -	Høy risiko
 
- Du ledes gjennom spørsmål om KI-systemets bruksområder (hjelpemiddelområdet, myndighetsutøvelse, ansatt-oppfølging, profilering, smale prosessteg osv.) slik at du ender med en klassifisering som kan brukes til å fylle ut kravene til KI i etterlevelsesløsningen, når disse er klare. 
+Du ledes gjennom spørsmål om KI-systemets bruksområder (hjelpemiddelområdet, myndighetsutøvelse, ansatt-oppfølging, profilering, smale prosessteg osv.) slik at du ender med en klassifisering som kan brukes til å fylle ut kravene til KI i etterlevelsesløsningen, når disse er klare. 
+
+
 ---
 
 # start
