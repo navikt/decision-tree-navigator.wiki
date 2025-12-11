@@ -7,7 +7,7 @@ Kategoriene i dette treet er:
 -	Lav risiko
 -	Høy risiko
 
-Du ledes gjennom spørsmål om KI-systemets bruksområder (hjelpemiddelområdet, myndighetsutøvelse, ansatt-oppfølging, profilering, smale prosessteg osv.) slik at du ender med en klassifisering som kan brukes til å fylle ut kravene til KI i etterlevelsesløsningen, når disse er klare. 
+ Du ledes gjennom spørsmål om KI-systemets bruksområder (hjelpemiddelområdet, myndighetsutøvelse, ansatt-oppfølging, profilering, smale prosessteg osv.) slik at du ender med en klassifisering som kan brukes til å fylle ut kravene til KI i etterlevelsesløsningen, når disse er klare. 
 ---
 
 # start
