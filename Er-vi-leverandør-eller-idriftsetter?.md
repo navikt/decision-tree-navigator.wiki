@@ -47,11 +47,11 @@ Vesentlig endring eller modelltilpasning
 Skal du trene, finjustere ('fine-tune'), endre parametere eller gjøre annet som vesentlig endrer KI-systemet?
 
 ## help
-Svar Ja dersom du foretar en endring etter at systemet er tatt i bruk som ikke var planlagt under den opprinnelige samsvarsvurderingen (Conformity Assessment) av systemet. Dette omfatter endringer som kan påvirke om systemet fortsatt oppfyller kravene i KI-forordningen eller endrer den tiltenkte bruken, for eksempel trening, finjustering eller parameterendringer. Endringer i operativsystemet eller programvarearkitekturen kan for eksempel også anses som vesentlige endringer.    
+Svar "Ja" dersom du gjør en endring etter at KI-systemet er tatt i bruk som kan påvirke om det fortsatt oppfyller kravene i KI-forordningen eller endrer den tiltenkte bruken. Dette kan for eksempel være trening, finjustering eller endringer i parametre. Endringer i operativsystemet eller programvarearkitekturen er også eksempler på vesentlige endringer. Leverandøren skal oppgi hva som er KI-systemets tiltenkte bruk. 
 
-Derimot vil endringer som var planlagt og vurdert av leverandøren i samsvarsvurderingen, som f.eks. endringer i algoritmen og ytelsen til KI-systemer som fortsetter å lære etter å ha blitt satt på markedet, ikke regnes som vesentlige endringer. Gjør du slike endringer svarer du Nei.
+Dersom KI-systemet er klassifisert av leverandøren som et KI-system med høy risiko må dere se på Samsvarsvruderingen (Conformity Assessment) som er utarbeidet for KI-systemet. Denne skal beskrive hvilke endringer leverandøren har lagt til rette for. Endringer som er planlagt og vurdert av leverandøren i samsvarsvurderingen, som f.eks. endringer i algoritmen og ytelsen til KI-systemer som fortsetter å lære etter å ha blitt satt på markedet, regnes ikke som vesentlige endringer. Gjør du slike endringer svarer du "Nei".
 
-Dersom Nav gjør en vesentlig endring må vi gjøre en ny samsvarsvurdering.
+Dersom Nav gjør en vesentlig endring må vi gjennomføre en ny samsvarsvurdering.
 
 ## read-more
 - read-more-about:
