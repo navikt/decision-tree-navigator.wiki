@@ -15,7 +15,7 @@ Har Nav utviklet eller spesialbestilt KI-systemet?
 
 ## help
 Svar Ja dersom Nav selv har utviklet KI-systemet, eller har fått det spesialtilpasset av en leverandør etter egne krav og spesifikasjoner.
-Svar Nei dersom Nav har kjøpt et ferdigutviklet KI-system («hyllevare») eller en generell KI-modell (GKI) som allerede finnes på markedet, uten at det er gjort spesialtilpasninger for Nav.
+Svar Nei dersom Nav har kjøpt et ferdigutviklet KI-system («hyllevare») eller en generell KI-modell som allerede finnes på markedet, uten at det er gjort spesialtilpasninger for Nav.
 
 ## read-more
 - read-more-about:
