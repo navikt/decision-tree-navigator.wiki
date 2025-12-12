@@ -111,7 +111,7 @@ Før du tar i bruk systemet på en ny måte, må du forsikre deg om at bruken er
 Nav som avsender
 
 ## q
-Skal KI-systemet tas i bruk under Navs eller logo?
+Skal KI-systemet tas i bruk under Navs navn eller logo?
 
 ## help
 Dersom Nav setter sitt navn eller varemerke (logo) på KI-systemet blir vi betraktet som leverandør av KI-systemet. 
