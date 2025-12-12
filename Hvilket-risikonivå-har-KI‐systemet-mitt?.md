@@ -190,13 +190,11 @@ Når KI-systemet forbedrer resultatet av en aktivitet tidligere utført av et me
 ### isReport
 - next: lowrisk
 - buttonText: Ja
-- label: KI-systemet brukes for å forbedre resultatet av en tidligere utført menneskelig oppgave eller aktivitet.
-
+- label: KI-systemet brukes for å forbedre resultatet av en oppgave eller aktivitet som tidligere er utført av et menneske?
 ### notReport
 - next: node7
 - buttonText: Nei
-- label: KI-systemet brukes *ikke* for å forbedre resultatet av en tidligere avsluttet menneskelig oppgave/aktivitet.
-
+- label: KI-systemet brukes *ikke* for å forbedre resultatet av en oppgave eller aktivitet tidligere utført av et menneske.
 ## note
 - label: Begrunn svaret ditt
 - hint:
