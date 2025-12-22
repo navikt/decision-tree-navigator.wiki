@@ -175,12 +175,12 @@ Dere må se på den konkrete bruken av KI-systemet og gjøre skriftlig vurdering
 ### isReport
 - next: lowrisk
 - buttonText: Ja
-- label: KI-systemet utfører kun et smalt prosesssteg.
+- label: KI-systemet utfører kun en snever prosedyremessig oppgave.
 
 ### notReport
 - next: node5
 - buttonText: Nei
-- label: KI-systemet utfører mer enn et smalt prosesssteg.
+- label: KI-systemet utfører mer enn en snever prosedyremessig oppgave.
 
 ## note
 - label: Begrunn svaret ditt
