@@ -157,13 +157,15 @@ Et eksempel: Dersom man ved hjelp av et KI-system vurderer bistandsbehovet til e
 
 # node4
 ## step-title
-KI som avgrenset prosesssteg
+KI som smalt prosesssteg
 
 ## q
-Skal KI- systemet kun utgjøre et smalt prosessteg?
+Skal KI- systemet kun utgjøre en snever prosedyremessig oppgave?
 
 ## help
-Dersom KI-systemet kun utfører en marginal oppgave, et såkalt smalt prosessteg (narrow procedural task, se KI-forordningen art. 6 nr. 3 bokstav a) anses ikke systemet å utgjøre en høy risiko. Eksempler på 'smalt prosessteg' (se fortalepunkt 53 i KI-forordningen) er der systemet brukes for å f.eks. strukturere ustrukturert data, klassifisere innkommende dokumenter i forhåndsdefinerte kategorier, eller der systemet brukes for å detektere duplikater blant et stort antall søknader. Her må dere se på den konkrete bruken av systemet og gjøre skriftlig vurdering. Husk også at slike systemer må registreres i EU-databasen etter KI-forordningen art. 71.
+KI-forordningen sier at KI-systemer som er nevnt i Annex III er høy risiko, men gjør unntak dersom systemet kun skal utføre en marginal oppgave, en såkalt "snever prosedyremessig oppgave" ("narrow procedural task". Eksempler på dette er der KI-systemet brukes for å f.eks. strukturere ustrukturert data, klassifisere innkommende dokumenter i forhåndsdefinerte kategorier, eller der systemet brukes for å detektere duplikater blant et stort antall søknader. 
+
+Dere må se på den konkrete bruken av KI-systemet og gjøre skriftlig vurdering. Husk også at slike systemer må registreres i EU-databasen etter KI-forordningen art. 71.
 
 ## read-more
 - read-more-about:
