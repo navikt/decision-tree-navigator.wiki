@@ -48,12 +48,12 @@ Skal KI-systemet brukes på hjelpemiddelområdet?
 Offentlig myndighetsutøvelse
 
 ## q
-Skal du bruke KI-systemet for å vurdere om personer har rett til offentlige ytelser og tjenester, samt for å gi, redusere, tilbakekalle eller kreve tilbake slike ytelser og tjenester?
+Skal du bruke KI-systemet for å vurdere om personer har rett til offentlige tjenester og ytelser, samt for å gi, redusere, tilbakekalle eller kreve tilbake slike ytelser og tjenester?
 
 ## help
 
 Dette spørsmålet gjelder KI-systemer som brukes av offentlige myndigheter som Nav, eller på deres vegne, for å avgjøre om personer har rett til viktige offentlige ytelser og tjenester. Dette omfatter blant annet helsetjenester, økonomisk bistand og andre vesentlige velferdsordninger. Det inkluderer også situasjoner der KI-systemet brukes til å tildele, redusere, tilbakekalle eller kreve tilbake slike ytelser.
-Hvis KI-systemet har en slik funksjon, skal svarer du Ja. Hvis det ikke har det, svarer du Nei.
+Hvis KI-systemet har en slik funksjon, svarer du "Ja". Hvis det ikke har det, svarer du "Nei".
 
 ## read-more
 - read-more-about:
@@ -113,10 +113,25 @@ Skal du bruke KI systemet til rekruttering og ansettelse eller for å monitorere
 Profilering av individer
 
 ## q
-Profilerer KI -systemet individer etter definisjonen i GDPR?
+Profilerer KI -systemet individer etter definisjonen i personvernforordningen (GDPR)?
 
 ## help
-GDPR artikkel 4 nr. 4 definerer profilering som 'enhver form for automatisert behandling av personopplysninger som innebærer å bruke personopplysninger for å vurdere visse personlige aspekter knyttet til en fysisk person, særlig for å analysere eller forutsi aspekter som gjelder nevnte fysiske persons arbeidsprestasjoner, økonomiske situasjon, helse, personlige preferanser, interesser, pålitelighet, atferd, plassering eller bevegelser'
+Profilering kan utgjøre en ekstra risiko for personers personvern og andre grunnleggende rettigheter. Med profilering menes å generere nye opplysninger om en person på bakgrunn av statistisk eller opplysninger om andre personer, for deretter å kunne si noe om den enkelte. Man kan på den måten gjøre antagelser om en person sin adferd, preferanser eller behov basert på opplysninger om lignende personer. Profiler kan for eksempel brukes for å analysere eller forutse arbeidsprestasjoner, økonomisk situasjon, helse, interesser eller oppførsel.
+
+For at en behandling av personopplysninger skal omfattes av personvernforordningens definisjon av profilering, må den skje gjennom kombinasjon av manuelle og automatiske steg eller helautomatiserte virkemidler, og ha som formål å predikere egenskaper ved personen og personens preferanser.
+
+
+Profileringen består dermed av tre elementer:
+
+1. Behandlingen innebærer bruk av personopplysninger.
+
+2. Profileringen er en automatisert behandling som bygger på ulike analyser, maskinlæring, statistikk o.l
+
+3. Formålet med behandlingen av disse personopplysningene er å utlede eller evaluere personlige aspekter ved en fysisk person.
+
+
+Et eksempel: Dersom man ved hjelp av et KI-system vurderer bistandsbehovet til en bruker fullt ut og plasserer vedkommende i en gruppe har vi foretatt en profilering. Dersom profileringen er en del av en beslutningsstøtte hvor saksbehandler har en reell mulighet til å overprøve resultatet, så er det en delautomatisk prosess.
+
 
 ## read-more
 - read-more-about:
