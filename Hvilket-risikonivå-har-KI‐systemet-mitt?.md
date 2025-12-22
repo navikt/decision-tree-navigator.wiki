@@ -165,7 +165,7 @@ Skal KI- systemet kun utgjøre en snever prosedyremessig oppgave?
 ## help
 KI-forordningen sier at KI-systemer som er nevnt i Annex III er høy risiko, men gjør unntak dersom systemet kun skal utføre en marginal oppgave, en såkalt "snever prosedyremessig oppgave" ("narrow procedural task". Eksempler på dette er der KI-systemet brukes for å f.eks. strukturere ustrukturert data, klassifisere innkommende dokumenter i forhåndsdefinerte kategorier, eller der systemet brukes for å detektere duplikater blant et stort antall søknader. 
 
-Dere må se på den konkrete bruken av KI-systemet og gjøre skriftlig vurdering. Husk også at slike systemer må registreres i EU-databasen etter KI-forordningen art. 71.
+Dere må se på den konkrete bruken av KI-systemet og gjøre skriftlig vurdering. 
 
 ## read-more
 - read-more-about:
